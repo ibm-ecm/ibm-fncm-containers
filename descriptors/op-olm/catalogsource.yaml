@@ -17,4 +17,4 @@ spec:
   displayName: ibm-fncm-operator
   publisher: IBM
   sourceType: grpc
-  image: icr.io/cpopen/ibm-fncm-catalog@sha256:7ce4670c086714e4c47b0e5710b980e89131b3a289f74c7c16ae3c99ea433e3d
+  image: icr.io/cpopen/ibm-fncm-catalog@sha256:6ebfe7eadb3eedb0091d0b777ca2335754b18cebd05ab5874d12b4cabf882286
