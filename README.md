@@ -1,13 +1,11 @@
-# IBM FileNet Content Manager 5.7.0 on Container
-
-> [!IMPORTANT]
-> **Content Cortex is now available!** IBM Content Cortex is the next-generation content management platform built on containers. A dedicated GitHub repository is available at [ibm-ecm/ibm-content-cortex-containers](https://github.com/ibm-ecm/ibm-content-cortex-containers) with resources, operators, and installation guidance for the new product release.
+# IBM FileNet Content Manager 5.7.0 on Container Samples
 
 This repository includes folders and resources to help you install the IBM FileNet Content Manager capabilities.
 Installation of the capabilities is done with the operator.
 
 |    Release     |   Tag   | CASE Version |      Date      |
 |:--------------:|:-------:|:------------:|:--------------:|
+| FNCM 5.7.0-IF7 | v57.0.7 |    5.7.7     | 12 / 03 / 2026 |
 | FNCM 5.7.0-IF6 | v57.0.6 |    5.7.6     | 09 / 30 / 2026 |
 | FNCM 5.7.0-IF5 | v57.0.5 |    5.7.5     | 07 / 29 / 2026 |
 | FNCM 5.7.0-IF4 | v57.0.4 |    5.7.4     | 05 / 27 / 2026 |
