@@ -5,6 +5,7 @@ Installation of the capabilities is done with the operator.
 
 |    Release     |   Tag   | CASE Version |      Date      |
 |:--------------:|:-------:|:------------:|:--------------:|
+| FNCM 5.7.0-IF8 | v57.0.8 |    5.7.8     | 12 / 16 / 2026 |
 | FNCM 5.7.0-IF7 | v57.0.7 |    5.7.7     | 12 / 03 / 2026 |
 | FNCM 5.7.0-IF6 | v57.0.6 |    5.7.6     | 09 / 30 / 2026 |
 | FNCM 5.7.0-IF5 | v57.0.5 |    5.7.5     | 07 / 29 / 2026 |
