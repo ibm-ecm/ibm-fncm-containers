@@ -10,19 +10,19 @@
 ###############################################################################
 
 # Release Details
-DATE = "2026-11-03"
-RELEASE = "IBM FileNet Content Manager 5.6.0-IF010"
+DATE = "2026-12-16"
+RELEASE = "IBM FileNet Content Manager 5.6.0-IF011"
 
 # Repository Details
-VERSION = "5.6.0-IF010"
+VERSION = "5.6.0-IF011"
 APP_VERSION = "24.0.0"
 
 # OLM Version Details
 CHANNEL = "v24.0"
-CSV = "v56.0.10"
+CSV = "v56.0.11"
 
 # Airgap Details
-CASE_VERSION = "5.6.13"
+CASE_VERSION = "5.6.14"
 CASE_NAME = "ibm-cp-fncm-case"
 
 
